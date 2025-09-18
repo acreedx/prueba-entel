@@ -1,0 +1,34 @@
+<div class="tabla-container">
+  <h2>Lista de Usuarios</h2>
+
+  <table>
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Nombre</th>
+        <th>Email</th>
+        <th>Rol</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let usuario of usuarios">
+        <td>{{ usuario.id }}</td>
+        <td>{{ usuario.nombre }}</td>
+        <td>{{ usuario.email }}</td>
+        <td>{{ usuario.rol }}</td>
+      </tr>
+    </tbody>
+  </table>
+  <div class="botones-acciones">
+    <div>
+      <button (click)="generarPDF()">📄 Generar PDF</button>
+      <button (click)="verPDF()">Ver pdf</button>
+    </div>
+    <div>
+      <button (click)="generarExcel()">📊 Generar Excel</button>
+    </div>
+    <div>
+      <button (click)="generarCSV()">📝 Generar CSV</button>
+    </div>
+  </div>
+</div>

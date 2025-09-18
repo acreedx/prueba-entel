@@ -1,0 +1,74 @@
+/* usuarios.component.css */
+.tabla-container {
+  width: 80%;
+  margin: 30px auto;
+  font-family: Arial, sans-serif;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  overflow: hidden;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+thead {
+  background-color: #4caf50;
+  color: white;
+}
+
+th,
+td {
+  text-align: left;
+  padding: 12px 15px;
+}
+
+tbody tr {
+  border-bottom: 1px solid #ddd;
+  transition: background-color 0.2s ease;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+tbody tr:hover {
+  background-color: #e8f5e9;
+  cursor: pointer;
+}
+
+/* Botones */
+.botones-acciones {
+  display: flex;
+  flex-direction: column;
+  margin-top: 20px;
+  text-align: center;
+}
+
+.botones-acciones button {
+  background-color: #4caf50;
+  border: none;
+  color: white;
+  padding: 12px 18px;
+  margin: 5px;
+  border-radius: 8px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: transform 0.2s, background-color 0.2s;
+}
+
+.botones-acciones button:hover {
+  background-color: #45a049;
+  transform: scale(1.05);
+}
+
+.botones-acciones button:active {
+  transform: scale(0.95);
+}
